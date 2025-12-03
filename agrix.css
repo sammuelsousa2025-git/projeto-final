@@ -1,0 +1,437 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+    margin-top: 1.5rem;
+}
+
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: #004d40;
+    color: white;
+    padding: 10px 30px;
+    z-index: 1000;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.header-content span {
+    font-size: 1.5em;
+    font-weight: bold;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+.header-content p {
+    font-size: 0.8em;
+    margin: 0;
+    font-style: italic;
+}
+
+header button {
+    color: white;
+    border: none;
+    padding: 5px 8px;
+    font-weight: 500;
+    transition: background-color 0.9s;
+    border-radius: 10%;
+    background-color: transparent;
+}
+
+header button:hover {
+    background-color: #388e3c;
+}
+
+body {
+    padding-top: 61px;
+    background-color: #004d4012;
+}
+
+.hero-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-sizing: border-box;
+    padding: 40px 30px;
+    min-height: 500px;
+}
+
+#hero img {
+    width: 40%;
+    height: auto;
+    border-radius: 10px;
+}
+
+#hero h1 {
+    font-size: 3.5rem;
+    color: #004d40;
+    margin-bottom: 5.5rem;
+    margin-top: 0%;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+#hero p {
+    font-size: 2.3rem;
+    color: #2f2b2b;
+    text-align: center;
+    max-width: 800px;
+    /* Limita a largura do parágrafo para melhor leitura */
+    margin: 0 auto 60px auto;
+    /* Centraliza o parágrafo */
+}
+
+#hero ul {
+    list-style: none;
+    font-size: 1.2rem;
+    align-items: center;
+    margin: 0;
+    padding: 0;
+}
+
+.hero-servicos {
+    padding: 0%;
+    align-items: center;
+    font-size: 1.3rem;
+    color: #2f2b2b;
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto 60px auto;
+}
+
+#agricultura {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-sizing: border-box;
+    padding: 40px 30px;
+    min-height: 500px;
+}
+
+#agricultura img {
+    width: 40%;
+    height: auto;
+    border-radius: 10px;
+    margin-bottom: 6.0rem;
+}
+
+#agricultura h2 {
+    font-size: 3.5rem;
+    color: #004d40;
+    margin-left: 2.5rem;
+    margin-bottom: 3.5rem;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+#agricultura p {
+    font-size: 1.5rem;
+    margin-bottom: 0.5rem;
+    margin-left: 1.5rem;
+    font-size: 1.3rem;
+    color: #2f2b2b;
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto 60px auto;
+}
+
+.agri-content {
+    margin-bottom: 3.5rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.secao-avicultura .container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    /* Padding lateral para respiro em telas menores */
+}
+
+
+
+.secao-imagem {
+    margin-bottom: 50px;
+    /* Espaçamento da imagem para o título */
+    width: 100%;
+    /* Remove o espaçamento padrão de figure */
+    padding: 0;
+    margin: 0;
+}
+
+.secao-imagem img {
+    width: 100%;
+    /* Faz a imagem se comportar como um banner, cobrindo o espaço sem distorcer */
+    height: 350px;
+    object-fit: cover;
+    /*garante que a imagem ocupe todo a dimensao do conteiner mesmo que para isso ela seja cortada, isso resolveu o problema da borda da imagem*/
+    display: block;
+    border-radius: 10px;
+}
+
+.secao-titulo {
+    font-size: 3.5rem;
+    color: #004d40;
+    margin-bottom: 5.5rem;
+    margin-top: 0;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    text-align: center;
+    line-height: 1.2;
+}
+
+.secao-subtitulo {
+    font-size: 1.3rem;
+    color: #555;
+    text-align: center;
+    max-width: 800px;
+    /* Limita a largura do parágrafo para melhor leitura */
+    margin: 0 auto 60px auto;
+    /* Centraliza o parágrafo */
+}
+
+/* 4. LAYOUT GRID PARA OS KPIS */
+
+.kpis-grid {
+    display: grid;
+    /* Definição do numero de colunas e espaço entre elas */
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+    margin-bottom: 70px;
+}
+
+.kpi-card {
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 8px;
+    border: 1px solid #e0e0e0;
+}
+
+.kpi-card h3 {
+    font-size: 1.5rem;
+    color: #004d40;
+}
+
+.kpi-card .beneficio-chave {
+    display: inline-block;
+    margin-top: 15px;
+    font-weight: bold;
+    color: #00bfa5;
+    /*cor para destaque */
+}
+
+/* 5. ESTILIZAÇÃO DO CTA DE DESTAQUE */
+.cta-destaque {
+    background-color: #004d40;
+    color: white;
+    padding: 40px;
+    border-radius: 8px;
+    text-align: center;
+    margin: 50px 0;
+}
+
+.cta-destaque .cta-titulo {
+    font-size: 2rem;
+    color: white;
+    margin-top: 0;
+    margin-bottom: 15px;
+    /* Ajusta para a fonte da seção */
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+.cta-destaque .cta-texto {
+    font-size: 1.1rem;
+    line-height: 1.5;
+}
+
+
+/* 6. estilização do botao dashboard */
+.cta-final-container {
+    text-align: center;
+    margin-top: 40px;
+}
+
+.btn-principal {
+    display: inline-block;
+    padding: 15px 40px;
+    background-color: #00bfa5;
+    color: white;
+    font-size: 1.1rem;
+    font-weight: bold;
+    border-radius: 5px;
+    transition: background-color 0.5s ease;
+    text-decoration: none;
+}
+
+.btn-principal:hover {
+    background-color: #009688;
+    /* Escurece um pouco ao passar o mouse */
+}
+
+footer {
+    font-size: 1.3rem;
+    color: #ffffff;
+    text-align: center;
+    max-width: 9000px;
+    margin: 0;
+    background-color: #2f2b2b;
+    padding: 0%;
+
+}
+
+@media (max-width: 768px) {
+
+    /* 1. HEADER (Cabeçalho) */
+    header {
+        /* Permite que o conteúdo do header se quebre se for muito longo */
+        flex-wrap: wrap;
+        padding: 10px 15px;
+        /* Garante que o menu e o botão fiquem visíveis */
+        height: auto;
+    }
+
+    /* O conteúdo do cabeçalho pode precisar de mais espaço vertical */
+    .header-content {
+        margin-bottom: 5px;
+    }
+
+    /* 2. SEÇÃO HERO (#hero) */
+    #hero {
+        /* EMPILHA: Muda a direção dos elementos de lado para cima/baixo */
+        flex-direction: column;
+        padding: 40px 20px;
+        min-height: auto;
+        /* Permite que o conteúdo defina a altura */
+    }
+
+    #hero h1 {
+        font-size: 2.5rem;
+        /* Reduz o tamanho da fonte H1 para caber na tela */
+        margin-bottom: 2rem;
+        text-align: center;
+        /* Garante que o título fica centralizado */
+        width: 100%;
+        /* Força a ocupar a linha inteira */
+    }
+
+    #hero img {
+        /* espaço que a imagem vai ocupar */
+        width: 100%;
+        margin-bottom: 30px;
+        /* Adiciona espaço abaixo da imagem empilhada */
+    }
+
+    /* O container do texto precisa de largura total para centralizar */
+    .hero-content {
+        width: 100%;
+        order: 2;
+        padding-top: 30px;
+        align-items: center;
+    }
+
+    /* 3. SEÇÃO AGRICULTURA (#agricultura) */
+    #agricultura {
+        /* EMPILHA: Muda a direção */
+        flex-direction: column;
+        padding: 40px 20px;
+        min-height: auto;
+    }
+
+    #agricultura img {
+        /* A imagem deve ocupar a maior parte da largura da tela */
+        width: 100%;
+        margin-bottom: 30px;
+        margin-top: 30px;
+        order: 2;
+    }
+
+    #agricultura h2 {
+        font-size: 2.5rem;
+        margin-left: 0;
+        /* Remove a margem extra da esquerda */
+        margin-bottom: 1.5rem;
+        text-align: center;
+        /* Centraliza o título */
+    }
+
+    #agricultura p {
+        font-size: 1.2rem;
+        /* Reduz o tamanho do parágrafo */
+        margin-left: 0;
+        /* Remove a margem extra da esquerda */
+        text-align: center;
+        /* Garante que o texto seja centralizado ou justificado */
+        padding: 0 10px;
+    }
+
+    .agri-content {
+        /* O container do texto precisa de largura total */
+        width: 100%;
+        margin-bottom: 0;
+        order: 1;
+        /* Coloca o conteúdo do texto acima da imagem */
+    }
+
+    .secao-titulo {
+        /* Diminui o título em telas pequenas, solucionando o problema da borda preta*/
+        font-size: 2.5rem;
+        margin-bottom: 3rem;
+    }
+
+    .secao-imagem img {
+        height: 200px;
+        /* Diminui a altura do banner */
+    }
+
+    .kpis-grid {
+        /* Muda para uma única coluna em telas pequenas */
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 1024px) {
+
+    /*para tablets maiores  */
+    #hero {
+        /* Garante que a seção HERO empilhe em tablets maiores */
+        flex-direction: column;
+    }
+
+    /*EMPILHAMENTO */
+    #agricultura {
+        /* Garante que a seção AGRICULTURA empilhe em tablets maiores */
+        flex-direction: column;
+    }
+
+    /* Garante que a imagem e o texto ocupem a largura total */
+    #hero img,
+    #agricultura img,
+    .hero-content,
+    .agri-content {
+        width: 100%;
+    }
+
+    /* Reduz o tamanho do título principal, que pode ficar exagerado em 1024px */
+    #hero h1,
+    #agricultura h2 {
+        font-size: 3rem;
+    }
+}
